@@ -1,3 +1,3 @@
-ec48e707a510f1e847c9f1b7fe3a48888ab5ff63c7de4282ada5c62bf8ec81a8  Minutes-Team-4.3.0-beta.3-Windows-x64.exe
-6ae530d08d7945e80f2576f8d90ad812bc2c955af843a032481f7b32c095e6c4  Minutes-Team-4.3.0-beta.3-macOS-arm64-QA.zip
-34a70e8b0838845ed7649c196ccb0446c1e9deb1be9327a2d979b34c367ebaf4  Minutes-Team-4.3.0-beta.3-macOS-x64-QA.zip
+61c089fffa9fe583ac3f4707f9e2b32c83a09e2d771e23690ef1b54881e1aac4  Minutes-Team-4.3.0-beta.4-Windows-x64.exe
+ac82339b12b8abbecac9e1a48777dfc3995d176264f1cf974c4166cccd4875b6  Minutes-Team-4.3.0-beta.4-macOS-arm64-QA.zip
+d487fb14c4622033ecb5de048980bd23fbbc1c958054836a7aaec1ccf8aa15c6  Minutes-Team-4.3.0-beta.4-macOS-x64-QA.zip
