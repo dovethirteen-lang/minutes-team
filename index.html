@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow"><meta name="referrer" content="no-referrer">
+<title>Minutes Team · 桌面版下载</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"><script defer src="release.js"></script><script defer src="app.js"></script></head>
+<body>
+<header class="bound"><a class="brand" href="#top"><img src="icon.png" width="32" height="32" alt="">Minutes <span>Team</span></a><nav><a href="#get">下载</a><a href="#guide">使用说明</a><a href="#versions">更新记录</a></nav></header>
+<main class="bound" id="top">
+<section id="get">
+<div class="intro"><div class="eyebrow"><i></i>公开测试 <span data-version></span></div>
+<h1>会后，直接看结论。</h1>
+<p>把手机录音合成一场，或直接在电脑上录音。<br>接入兼容的 AI 服务后，查看纪要、待办与原话。</p>
+<div class="actions"><a class="download" id="win" href="https://github.com/dovethirteen-lang/minutes-team/releases/download/v4.3.0-beta.3/Minutes-Team-4.3.0-beta.3-Windows-x64.exe" download><svg viewBox="0 0 20 20" width="16" fill="currentColor" aria-hidden="true"><path d="M0 0h9v9H0zM11 0h9v9h-9zM0 11h9v9H0zM11 11h9v9h-9z"/></svg>下载 Windows 版</a><a class="mac" href="#mac">macOS 测试版 <span aria-hidden="true">↓</span></a></div>
+<small id="size"></small>
+</div>
+<figure><div class="preview"><button id="zoom" aria-label="放大查看示例"><img id="shot" src="minutes.png" alt="会议纪要示例"></button></div>
+<figcaption><button aria-pressed="true" data-img="minutes">会议纪要</button><button aria-pressed="false" data-img="transcript">逐字稿</button><button aria-pressed="false" data-img="import">多段导入</button></figcaption></figure>
+</section>
+<section class="blocks" id="guide"><h2>第一次使用</h2>
+<div><h3>先试录一小段</h3><p>开始前请征得参会人同意。线上会议选择麦克风和系统声音，录制十秒后回听，确认双方都听得见。</p></div>
+<div><h3>按需开启 AI 整理</h3><p>默认只在本机录音。AI 功能需自备兼容的网关和授权，启用后会向该网关发送音频或文本。</p></div>
+<div><h3>从原话核对结论</h3><p>点「查看依据」回到原文。复制的路径只适用于能读取本机文件的助手，不会把录音分享给其他人。</p></div>
+</section>
+<section class="info" id="mac"><h2>macOS 测试版</h2><div>
+<p>仅供有测试环境的用户验证。两个包都未经 Mac 真机验收、开发者签名及 Apple 公证。日常使用请等正式版。</p>
+<details><summary>选择 Apple 芯片或 Intel 测试包</summary><p>适用于 macOS 14.2 及以上的测试环境。点左上角苹果菜单的「关于本机」，按芯片选择。若系统阻止打开，请等待签名版本，保留安全保护。</p><div id="macfiles"></div></details></div></section>
+<section class="info" id="versions"><h2>更新记录</h2><div>
+<div id="history"></div>
+<details><summary>已有团队版，怎么升级？</summary><p>先备份重要录音，等录音与整理完成，从托盘退出应用。下载同一系统的新版，覆盖安装后核对版本和历史记录。个人版记录与团队版分开保存。</p></details>
+<details><summary>下载文件和 SHA-256 校验值</summary><p>请从可信的下载页获取安装包。目前为未签名测试包。校验值用于核对文件是否一致，无法替代发布者签名。</p><div id="hash"></div><a href="SHA256SUMS.txt">查看校验文件</a></details>
+</div></section>
+</main><footer class="bound"><span>Minutes Team　·　原作者 linsidun</span><span><a href="https://github.com/dovethirteen-lang/minutes-team/releases/tag/v4.3.0-beta.3">GitHub 发布页 ↗</a>　·　请遵守随附的使用说明</span></footer>
+<dialog><button id="close" aria-label="关闭放大图">×</button><img src="minutes.png" alt="放大的应用界面"></dialog></body></html>
